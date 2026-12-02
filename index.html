@@ -16,6 +16,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/css/style.css" />
+    <link rel="preload" as="image" href="/img/ingrid-720.webp" type="image/webp" imagesrcset="/img/ingrid-480.webp 480w, /img/ingrid-720.webp 720w" imagesizes="(max-width: 62rem) 80vw, 28rem" fetchpriority="high" />
 
     <link rel="icon" href="/img/logo com circulo.jpg" type="image/jpeg" />
     <link rel="apple-touch-icon" href="/img/logo.png" />
@@ -26,24 +27,33 @@
     <meta property="og:url" content="https://www.consultorioingridguimaraes.com.br/" />
     <meta property="og:title" content="Neuropsicóloga em Salvador/BA | Ingrid Guimarães" />
     <meta property="og:description" content="Neuropsicóloga clínica em Salvador: avaliação neuropsicológica, psicoterapia (TCC e Terapia do Esquema) e reabilitação cognitiva. Presencial e online." />
-    <!-- TODO: trocar por /img/social-share.jpg (1200x630) quando existir -->
-    <meta property="og:image" content="https://www.consultorioingridguimaraes.com.br/img/logo.png" />
+    <meta property="og:image" content="https://www.consultorioingridguimaraes.com.br/img/social-share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Ingrid Guimarães, neuropsicóloga clínica em Salvador, Bahia" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Neuropsicóloga em Salvador/BA | Ingrid Guimarães" />
     <meta name="twitter:description" content="Neuropsicóloga clínica em Salvador: avaliação neuropsicológica, psicoterapia (TCC e Terapia do Esquema) e reabilitação cognitiva. Presencial e online." />
-    <meta name="twitter:image" content="https://www.consultorioingridguimaraes.com.br/img/logo.png" />
+    <meta name="twitter:image" content="https://www.consultorioingridguimaraes.com.br/img/social-share.jpg" />
 
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "MedicalBusiness",
+      "@type": [
+        "MedicalBusiness",
+        "LocalBusiness"
+      ],
       "@id": "https://www.consultorioingridguimaraes.com.br/#consultorio",
       "name": "Consultório Ingrid Guimarães",
       "url": "https://www.consultorioingridguimaraes.com.br/",
       "logo": "https://www.consultorioingridguimaraes.com.br/img/logo.jpg",
-      "image": "https://www.consultorioingridguimaraes.com.br/img/logo.png",
+      "image": [
+        "https://www.consultorioingridguimaraes.com.br/img/social-share.jpg",
+        "https://www.consultorioingridguimaraes.com.br/img/ingrid-720.webp",
+        "https://www.consultorioingridguimaraes.com.br/img/logo.png"
+      ],
       "description": "Consultório de neuropsicologia clínica em Salvador, Bahia: avaliação neuropsicológica, psicoterapia (TCC e Terapia do Esquema) e reabilitação cognitiva para crianças, adultos e idosos.",
       "medicalSpecialty": "Neuropsicologia",
       "founder": {
@@ -104,6 +114,8 @@
       "name": "Ingrid Guimarães",
       "jobTitle": "Neuropsicóloga Clínica",
       "url": "https://www.consultorioingridguimaraes.com.br/",
+      "image": "https://www.consultorioingridguimaraes.com.br/img/ingrid-720.webp",
+      "description": "Psicóloga e neuropsicóloga clínica em Salvador, Bahia, com mais de 11 anos de experiência em avaliação neuropsicológica, psicoterapia e reabilitação cognitiva.",
       "worksFor": {
         "@id": "https://www.consultorioingridguimaraes.com.br/#consultorio"
       },
@@ -239,7 +251,7 @@
                 <figure class="portrait">
                     <span class="orb orb--plum" aria-hidden="true"></span>
                     <span class="orb orb--teal" aria-hidden="true"></span>
-                    <img src="/img/ingrid.webp" width="1000" height="1000" alt="Ingrid Guimarães, neuropsicóloga clínica em Salvador" fetchpriority="high" />
+                    <img src="/img/ingrid-720.webp" srcset="/img/ingrid-480.webp 480w, /img/ingrid-720.webp 720w" sizes="(max-width: 62rem) 80vw, 28rem" width="720" height="720" alt="Ingrid Guimarães, neuropsicóloga clínica em Salvador" fetchpriority="high" />
                 </figure>
             </div>
         </section>
@@ -295,7 +307,6 @@
                     <h2>Perguntas frequentes sobre neuropsicologia</h2>
                     <p>Respostas diretas para as dúvidas mais comuns antes da primeira consulta.</p>
                 </div>
-                <!-- TODO: revisar as respostas com a Ingrid (valores, duração, convênios) -->
                 <div class="faq"><details><summary>O que faz um neuropsicólogo?</summary><div class="ans"><p>O neuropsicólogo estuda a relação entre o funcionamento do cérebro e o comportamento. Avalia funções como memória, atenção, linguagem e planejamento, e atua na reabilitação dessas funções.</p></div></details>
 <details><summary>O que é uma avaliação neuropsicológica?</summary><div class="ans"><p>É um processo com entrevistas e testes padronizados que mapeia as funções cognitivas e emocionais de uma pessoa. Ao final, ela recebe um relatório detalhado com os resultados e orientações.</p></div></details>
 <details><summary>Para quem a neuropsicologia é indicada?</summary><div class="ans"><p>Para crianças com dificuldades de aprendizagem ou suspeita de TDAH, adultos com queixas de memória e atenção, idosos com suspeita de declínio cognitivo e pessoas com sequelas neurológicas.</p></div></details>
@@ -323,7 +334,7 @@
                             <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=Av.+Tancredo+Neves,+1632,+Salvador,+BA" target="_blank" rel="noopener noreferrer">Abrir no Google Maps</a>
                             <a class="btn btn-outline" href="https://waze.com/ul?q=Av.%20Tancredo%20Neves%2C%201632%2C%20Salvador&navigate=yes" target="_blank" rel="noopener noreferrer">Abrir no Waze</a>
                         </div>
-                        <p class="areas">Atende pacientes de toda Salvador e da região metropolitana, presencialmente, e de qualquer lugar por consulta online.</p>
+                        <p class="areas">Atende pacientes de toda Salvador, sem restrição de bairro, presencialmente, e de qualquer lugar por consulta online.</p>
                     </div>
                     <div class="map">
                         <iframe title="Mapa com a localização do consultório, na Avenida Tancredo Neves, 1632" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1155.8513911895984!2d-38.454057569705355!3d-12.984310061748243!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7161b10049d63ef%3A0x5db7abe00761d876!2sSalvador%20Trade%20Center!5e0!3m2!1spt-BR!2sbr!4v1751394110656!5m2!1spt-BR!2sbr" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
@@ -371,7 +382,7 @@
                 </div>
                 <div>
                     <b>Serviços</b>
-                    <ul><li><a href="/avaliacao-neuropsicologica/">Avaliação Neuropsicológica</a></li><li><a href="/psicoterapia/">Psicoterapia</a></li><li><a href="/reabilitacao-cognitiva/">Reabilitação Cognitiva</a></li></ul>
+                    <ul><li><a href="/avaliacao-neuropsicologica/">Avaliação Neuropsicológica</a></li><li><a href="/psicoterapia/">Psicoterapia</a></li><li><a href="/reabilitacao-cognitiva/">Reabilitação Cognitiva</a></li><li><a href="/avaliacao-neuropsicologica-tdah/">TDAH</a></li><li><a href="/avaliacao-neuropsicologica-infantil/">Infantil</a></li><li><a href="/avaliacao-neuropsicologica-idosos/">Memória e declínio cognitivo</a></li><li><a href="/diferenca-psicologo-neuropsicologo-psiquiatra/">Psicólogo, neuropsicólogo e psiquiatra</a></li><li><a href="/esquecimento-normal-ou-sinal-de-alerta/">Esquecimento: normal ou alerta?</a></li><li><a href="/como-se-preparar-para-avaliacao-neuropsicologica/">Como se preparar</a></li></ul>
                 </div>
                 <div>
                     <b>Contato</b>

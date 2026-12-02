@@ -343,3 +343,7 @@ h2 { font-size: clamp(1.9rem, 3.6vw, 2.75rem); }
 .svc-main .more, .svc-side .more { margin-top: auto; }
 .svc-side h3 { font-family: var(--font-display); font-weight: 500; font-size: clamp(1.5rem, 2.4vw, 1.9rem); letter-spacing: -0.02em; }
 @media (max-width: 62rem) { .svc { grid-template-columns: minmax(0, 1fr); } }
+
+.linklist li a { font-weight: 700; color: var(--plum-dark); text-underline-offset: 3px; }
+.article .back { margin-top: 2rem; }
+.article .back .more { display: inline-block; }
