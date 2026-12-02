@@ -69,3 +69,13 @@ if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-mot
     }, { rootMargin: '0px 0px -8% 0px' });
     targets.forEach((el) => { el.classList.add('reveal'); io.observe(el); });
 }
+
+// 5. Eventos de conversão (Plausible): cliques no WhatsApp, e-mail e telefone
+document.addEventListener('click', (ev) => {
+    const a = ev.target.closest && ev.target.closest('a[href]');
+    if (!a || typeof window.plausible !== 'function') return;
+    const href = a.getAttribute('href') || '';
+    if (href.includes('wa.me')) window.plausible('WhatsApp', { props: { local: a.classList.contains('fab') ? 'botao-flutuante' : (a.closest('header') ? 'cabecalho' : (a.closest('footer') ? 'rodape' : 'pagina')) } });
+    else if (href.startsWith('mailto:')) window.plausible('Email');
+    else if (href.includes('google.com/maps') || href.includes('waze.com')) window.plausible('Como chegar');
+});
