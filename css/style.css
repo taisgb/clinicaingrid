@@ -350,3 +350,6 @@ h2 { font-size: clamp(1.9rem, 3.6vw, 2.75rem); }
 
 /* Foto recortada na mesma forma do arco: base reta some, cantos acompanham o arco */
 .portrait img { filter: none; clip-path: inset(0 8% 0 8% round 0 0 40px 40px); }
+
+/* Arco: raios sem 999px (o navegador os reduzia e encolhia também os cantos de baixo, deixando um vão roxo) */
+.portrait::before, .portrait::after { border-radius: 50% 50% 40px 40px / 50% 50% 40px 40px; }
