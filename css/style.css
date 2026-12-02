@@ -347,3 +347,8 @@ h2 { font-size: clamp(1.9rem, 3.6vw, 2.75rem); }
 .linklist li a { font-weight: 700; color: var(--plum-dark); text-underline-offset: 3px; }
 .article .back { margin-top: 2rem; }
 .article .back .more { display: inline-block; }
+
+/* Foto: base dissolve suavemente, sem corte reto nos ombros */
+.portrait img { -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 76%, transparent 97%); mask-image: linear-gradient(to bottom, #000 0%, #000 76%, transparent 97%); filter: none; }
+.portrait::before { bottom: 3%; border-radius: 999px 999px 999px 999px / 999px 999px 60px 60px; }
+.portrait::after { bottom: 3%; border-radius: 999px 999px 999px 999px / 999px 999px 60px 60px; }
